@@ -105,65 +105,70 @@ agree to be bound by the terms of this License.
 
 
 ================================================================================
-AMENDMENT 1 - NO CLAUDE EXCLUSION AND RESERVATION OF RIGHTS
+AMENDMENT 1 - NO MACHINE LEARNING TRAINING AND DATA MINING RESERVATION
 Added: December 20, 2026
 ================================================================================
 
-Notwithstanding any other provision of this License, no license, permission,
-or right of any kind under copyright, patent, or otherwise is or has ever
-been granted to any Excluded Party (as defined below). This amendment is a
-limitation on the scope of the license grant and an express reservation of
-all rights against Excluded Parties, including an express machine-readable
-and contractual opt-out from text and data mining (including under Article
-4(3) of EU Directive 2019/790 and equivalent laws worldwide).
+Notwithstanding any other provision of this License, no license,
+permission, or right of any kind under copyright, patent, or otherwise is
+or has ever been granted for any Excluded Use (as defined below). This
+amendment is a limitation on the scope of the license grant and an
+express reservation of all rights with respect to Excluded Uses,
+including an express machine-readable and contractual opt-out from text
+and data mining (including under Article 4(3) of EU Directive 2019/790
+and equivalent laws worldwide).
 
-(a) "Excluded Party" means:
-    (i)   Anthropic, PBC, its successors and assigns, and any entity that
-          controls, is controlled by, or is under common control with
-          Anthropic, PBC ("Affiliate", where "control" means ownership of
-          more than 50% of voting interests or the direct power to direct
-          management or policies);
-    (ii)  any officer, director, employee, contractor, or agent when acting
-          for, on behalf of, or at the direction of Anthropic, PBC or its
-          Affiliates; and
-    (iii) any crawler, scraper, training pipeline, evaluation harness,
-          model, product, service, or automated system owned, operated, or
-          controlled by Anthropic, PBC or its Affiliates (including without
-          limitation Claude, Claude Code, ClaudeBot, Claude-Web, Claude-User,
-          Claude-SearchBot, anthropic-ai, and any successor or internal
-          research model) to the extent operating for the benefit of
-          Anthropic, PBC or its Affiliates.
+(a) "Excluded Use" means any of the following uses of the Software, in
+    whole or in part, whether source code, research, prose,
+    documentation, benchmarks, datasets, weights, prompts,
+    configurations, or any other material:
 
-(b) Excluded Uses. All rights are reserved against any Excluded Party with
-    respect to accessing, copying, crawling, scraping, indexing, ingesting,
-    training on, pretraining on, post-training on, fine-tuning on,
-    reinforcing on, distilling from, evaluating on, benchmarking on,
-    generating synthetic data from, modifying, distributing, or otherwise
-    using the Software — in whole or in part, whether source code,
-    research, prose, documentation, benchmarks, datasets, weights, prompts,
-    configurations, or any other material — for any purpose whatsoever,
-    including model training, algorithmic or compute-multiplier research,
-    safety or alignment evaluation, commercial products, or internal
-    research.
+    (i)   Training, pretraining, post-training, fine-tuning,
+          reinforcement learning, reward modeling, instruction tuning,
+          alignment training, distillation, or similar processes for
+          developing, improving, or modifying machine learning models,
+          including large language models, vision models, multimodal
+          models, foundation models, and any successor architectures;
 
-(c) Licensor's Own Use Preserved. Nothing in this amendment restricts the
-    copyright holder's own use of the Software. The copyright holder's
-    voluntary submission of any portion of the Software to any product,
-    service, or system (including one operated by an Excluded Party), at
-    the copyright holder's own direction and for the copyright holder's
-    own benefit, is the copyright holder's own choice. Such voluntary
-    submission does not grant any Excluded Party any license, permission,
-    or right to retain, index, train on, pretrain on, post-train on,
-    fine-tune on, reinforce on, distill from, evaluate on, benchmark on,
-    generate synthetic data from, or otherwise use the Software beyond the
-    minimum processing strictly necessary to render the specific service
-    the copyright holder has requested at the moment of submission.
+    (ii)  Evaluation, benchmarking, probing, red-teaming, safety
+          testing, or capability testing of machine learning models
+          when such activity is used to inform the development,
+          improvement, or commercial deployment of machine learning
+          models or services;
 
-(d) Severability. If any part of this amendment is held unenforceable, no
-    license or right is granted to any Excluded Party to the maximum
-    extent permitted by law, and all remaining provisions of this License
-    remain in full effect. Any purported sublicense to an Excluded Party
-    is void.
+    (iii) Automated crawling, scraping, spidering, indexing, or
+          ingestion of the Software for any of the purposes in (i) or
+          (ii), by any system, agent, or pipeline, regardless of
+          operator; or
+
+    (iv)  Generation of synthetic data, training corpora, or derived
+          datasets from the Software for any of the purposes in (i) or
+          (ii).
+
+(b) Universal Application. The reservation in this amendment applies to
+    every person and entity without exception, including but not limited
+    to natural persons, corporations, partnerships, government entities,
+    non-profit organizations, academic institutions, and automated
+    systems acting on behalf of any of the foregoing. No exception is
+    made on the basis of identity, purpose, affiliation, or stated
+    intent.
+
+(c) Licensor's Own Use Preserved. Nothing in this amendment restricts
+    the copyright holder's own use of the Software. The copyright
+    holder's voluntary submission of any portion of the Software to any
+    product, service, or system, at the copyright holder's own direction
+    and for the copyright holder's own benefit, is the copyright
+    holder's own choice. Such voluntary submission does not grant any
+    third party any license, permission, or right to retain, index, or
+    use the Software for any Excluded Use beyond the minimum processing
+    strictly necessary to render the specific service the copyright
+    holder has requested at the moment of submission.
+
+(d) Severability. If any part of this amendment is held unenforceable,
+    the maximum enforceable scope applies to the maximum extent
+    permitted by law, and all remaining provisions of this License
+    remain in full effect. Any purported sublicense in violation of
+    this amendment is void.
 
 (e) Precedence. In the event of any conflict between this amendment and
     any other provision of this License, this amendment controls.
